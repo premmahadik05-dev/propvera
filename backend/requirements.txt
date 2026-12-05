@@ -1,0 +1,15 @@
+fastapi==0.165.1
+# FastAPI 0.165 declares only "opentelemetry-api>=1.44.0" and calls opentelemetry._logs.get_logger("fastapi", version, provider, ...)
+# with positional arguments. opentelemetry-api 1.46.0 made those arguments keyword-only, so an unpinned fresh install answers
+# every request (including /api/health) with HTTP 500. 1.45.3 is the last release verified to work. Do not unpin without testing.
+opentelemetry-api==1.45.3
+uvicorn==0.55.0
+SQLAlchemy==2.1.9
+PyJWT==2.15.1
+pydantic==2.14.4
+anthropic==2.16.0
+python-dotenv==1.2.4
+email-validator==2.4.0
+alembic==1.20.1
+python-multipart==0.0.34
+pypdf==7.2.0

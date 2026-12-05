@@ -1,0 +1,34 @@
+# Verified set of every package the app resolves on a fresh install (Linux, Python 3.13, 4 Dec 2026). Used as pip constraints:
+#   python -m pip install -r backend\requirements.txt -c backend\constraints.txt
+# Packages that exist only on Windows (for example colorama) are not listed and resolve normally.
+alembic==1.20.1
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anthropic==2.16.0
+anyio==4.16.0
+click==8.5.1
+dnspython==2.9.2
+docstring_parser==0.18.0
+email-validator==2.4.0
+fastapi==0.165.1
+h11==0.16.0
+httpcore2==2.18.0
+httpx2==2.18.0
+idna==3.21
+jiter==0.19.0
+Mako==1.4.3
+MarkupSafe==3.0.4
+opentelemetry-api==1.45.3
+pydantic==2.14.4
+pydantic_core==2.50.5
+PyJWT==2.15.1
+python-dotenv==1.2.4
+python-multipart==0.0.34
+sniffio==1.3.1
+SQLAlchemy==2.1.9
+starlette==1.10.0
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+uvicorn==0.55.0
+pypdf==7.2.0
