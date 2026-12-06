@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="brand/propvera-logo.png" alt="Propvera: Intelligent Operations. Exceptional Property Experiences." width="380" />
+
   <h1>Propvera</h1>
   <p><strong>Intelligent Operations. Exceptional Property Experiences.</strong></p>
   <p>AI-assisted maintenance coordination for residential property managers, designed to work alongside existing property-management software.</p>
