@@ -1,8 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="frontend/public/brand/logo-transparent-light.svg" />
-    <img src="frontend/public/brand/logo-transparent-dark.svg" alt="Propvera" height="76" />
-  </picture>
+  <img src="brand/propvera-logo.png" alt="Propvera: Intelligent Operations. Exceptional Property Experiences." width="380" />
   <h1>Propvera</h1>
   <p><strong>Intelligent Operations. Exceptional Property Experiences.</strong></p>
   <p>AI-assisted maintenance coordination for residential property managers, designed to work alongside existing property-management software.</p>
@@ -89,7 +86,7 @@ Real captures of the running app with fictional demo data are in [`frontend/publ
 | ![Work order](frontend/public/images/app/ui-workorder.webp) | ![Approvals](frontend/public/images/app/ui-approvals.webp) |
 | Work order and verification | Spend approvals |
 
-Also available there: properties, vendors, reports and AI Control Center. Note: these app captures were taken before the final Tower Portal logo was applied, so the sidebar still shows the earlier mark; retake them after UI changes (see [`docs/IMAGES.md`](docs/IMAGES.md)).
+Also available there: properties, vendors, reports and AI Control Center. Note: the logo at the top of this README is the newer skyline logo in [`brand/propvera-logo.png`](brand/propvera-logo.png). The app itself, its screenshots and the bundled brand files in `frontend/public/brand/` still show the earlier marks (the sidebar in these captures shows an older arch mark), because the app has not been updated to the new logo. Retake the captures after that change (see [`docs/IMAGES.md`](docs/IMAGES.md)).
 
 ## Run locally
 
